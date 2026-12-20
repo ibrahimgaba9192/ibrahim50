@@ -68,4 +68,4 @@ NoireBrew_Website_clean/
 
 ## Author
 
-[Your name], [course name], [university]
+Group Ibrahim: Muhammad Ibrahim, Zainab Bukhari and Sadia Nasir. Applications of ICT, Institute of Space Technology (IST), Islamabad.
