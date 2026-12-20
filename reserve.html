@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations | Noiré Brew</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="index.html">NOIRÉ BREW</a>
+      <a class="btn gold" href="reserve.html">Reserve a table</a>
+    </div>
+  </header>
+
+  <nav>
+    <div class="wrap">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="reserve.html" class="active" aria-current="page">Reservations</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section>
+      <div class="wrap split top">
+        <form>
+          <h1>Reserve a table</h1>
+          <label for="name">Full name</label>
+          <input id="name" type="text">
+          <label for="phone">Phone number</label>
+          <input id="phone" type="tel">
+          <label for="date">Date</label>
+          <input id="date" type="date">
+          <label for="time">Time</label>
+          <input id="time" type="time">
+          <label for="guests">Number of guests</label>
+          <input id="guests" type="number" min="1" max="10">
+          <label for="note">Special request (optional)</label>
+          <textarea id="note" rows="3"></textarea>
+          <button class="btn gold" type="button">Confirm booking</button>
+        </form>
+        <aside>
+          <div class="card">
+            <h3>Opening hours</h3>
+            <p>Daily: 8:00 am to 11:00 pm</p>
+          </div>
+          <div class="card">
+            <h3>Good to know</h3>
+            <p>Tables are held for 15 minutes. For more than 10 guests, please contact us.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap cols">
+      <div>
+        <h3>Noiré Brew</h3>
+        <p>Good coffee and a calm place to sit.</p>
+      </div>
+      <div>
+        <h3>Visit (sample details)</h3>
+        <p>12 Sample Street, Islamabad, Pakistan<br>hello@noirebrew.example.com<br>Daily: 8:00 am to 11:00 pm</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <p><a href="menu.html">Menu</a><br><a href="specials.html">Specials</a><br><a href="reserve.html">Reservations</a><br><a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
